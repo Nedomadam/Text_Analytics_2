@@ -218,3 +218,5 @@ __marimo__/
 .streamlit/secrets.toml
 
 Semestral_work/Data
+
+Semestral_work/Models
